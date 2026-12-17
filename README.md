@@ -7,6 +7,8 @@ page-code
 Official implementation of the paper submitted to the *Journal of
 Electronic Imaging*.
 
+Copyright Notice: This code is provided solely for the purpose of peer review and reproducibility verification by the editors and reviewers of the Journal of Electronic Imaging. No license is granted for any other use, modification, or distribution without explicit permission from the copyright holder.
+
 Failed-die clusters of different defect classes can be similar in shape.
 This work shows that **where** a cluster sits on the wafer is as
 informative as **what** it looks like, and fuses the two cues.
