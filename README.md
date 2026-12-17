@@ -65,6 +65,4 @@ Experiments use **WM-811K** (811,457 wafer maps; 172,950 labeled).
 Only the eight defect classes are used: Center, Donut, Edge-Loc,
 Edge-Ring, Loc, Near-full, Random, Scratch.
 
-Download from Kaggle:https://www.kaggle.com/datasets/qingyi/wm811k-wafer-map](https://www.kaggle.com/code/loozin/wm-811k-wafermap
-
-Arrange the data as:
+Download from Kaggle:https://www.kaggle.com/code/loozin/wm-811k-wafermap/
